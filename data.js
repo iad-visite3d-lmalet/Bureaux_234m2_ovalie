@@ -192,10 +192,16 @@ var APP_DATA = {
           "target": "6-bureau-3"
         },
         {
-          "yaw": -1.4608405839192538,
-          "pitch": 0.243473430653209,
+          "yaw": -1.5001104920891264,
+          "pitch": 0.18456856839840025,
           "rotation": 0,
           "target": "10-espace-detente"
+        },
+        {
+          "yaw": -1.4215706757493813,
+          "pitch": 0.2827433388230813,
+          "rotation": 0,
+          "target": "13-bureau-5"
         }
       ],
       "infoHotspots": []
@@ -354,12 +360,6 @@ var APP_DATA = {
           "pitch": 0.24979918848775817,
           "rotation": 0,
           "target": "13-bureau-5"
-        },
-        {
-          "yaw": -1.3638772453514032,
-          "pitch": 0.27439719929345335,
-          "rotation": 0,
-          "target": "14-local-technique"
         },
         {
           "yaw": -1.2712643377249735,
