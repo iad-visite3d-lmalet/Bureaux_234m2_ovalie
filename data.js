@@ -476,17 +476,11 @@ var APP_DATA = {
       ],
       "faceSize": 1944,
       "initialViewParameters": {
-        "yaw": 0.4206401894001508,
+        "yaw": -0.21550936778640548,
         "pitch": 0.15,
         "fov": 1.9
       },
       "linkHotspots": [
-        {
-          "yaw": 0.4206401894001508,
-          "pitch": 0.2945620873343981,
-          "rotation": 0,
-          "target": "7-sanitaires"
-        },
         {
           "yaw": -0.21550936778640548,
           "pitch": 0.3097297719863939,
@@ -617,7 +611,7 @@ var APP_DATA = {
           "yaw": 1.8815686676161272,
           "pitch": 0.3853054544067911,
           "rotation": 0,
-          "target": "7-sanitaires"
+          "target": "3-espace-central"
         }
       ],
       "infoHotspots": []
@@ -655,7 +649,7 @@ var APP_DATA = {
           "yaw": 2.436584407712022,
           "pitch": 0.75,
           "rotation": 0,
-          "target": "7-sanitaires"
+          "target": "3-espace-central"
         }
       ],
       "infoHotspots": []
