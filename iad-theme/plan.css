@@ -1,0 +1,47 @@
+#iadPlan {
+  position: absolute;
+  right: 16px;
+  bottom: calc(var(--iad-bottom-height, 82px) + 16px);
+  width: 210px;
+  background: rgba(255, 255, 255, .94);
+  border-radius: 12px;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, .28);
+  z-index: 20;
+  overflow: hidden;
+  font-family: inherit;
+  color: #0b3a5c;
+}
+#iadPlan .iad-plan-head {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 7px 8px 7px 12px;
+  background: #0d5c8c; color: #fff;
+  font-size: 13px; font-weight: 700;
+}
+#iadPlan .iad-plan-toggle {
+  width: 26px; height: 26px; border: 0; border-radius: 6px;
+  background: rgba(255, 255, 255, .18); color: #fff;
+  font-size: 18px; line-height: 1; cursor: pointer;
+}
+#iadPlan .iad-plan-toggle:hover { background: rgba(255, 255, 255, .3); }
+#iadPlan.collapsed .iad-plan-body { display: none; }
+#iadPlan .iad-plan-body { padding: 8px; }
+#iadPlan .iad-plan-stage { position: relative; }
+#iadPlan .iad-plan-stage img { display: block; width: 100%; height: auto; }
+#iadPlan .iad-plan-stage svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+#iadPlan .iad-plan-cone { fill: rgba(13, 92, 140, .28); stroke: rgba(13, 92, 140, .55); stroke-width: 1.5; }
+#iadPlan .iad-plan-marker { cursor: pointer; }
+#iadPlan .iad-plan-marker .hit { fill: transparent; }
+#iadPlan .iad-plan-marker .dot { fill: #fff; stroke: #0d5c8c; stroke-width: 3; transition: r .2s; }
+#iadPlan .iad-plan-marker:hover .dot { fill: #cfe6f5; }
+#iadPlan .iad-plan-marker.active .dot { fill: #e8562a; stroke: #fff; stroke-width: 3; r: 9; }
+#iadPlan .iad-plan-floors { display: flex; gap: 4px; flex-wrap: wrap; margin-top: 6px; }
+#iadPlan .iad-plan-floors:empty { display: none; }
+#iadPlan .iad-plan-floors button {
+  flex: 1; min-width: 0; border: 1px solid #0d5c8c; background: #fff; color: #0d5c8c;
+  border-radius: 6px; font-size: 12px; padding: 4px 6px; cursor: pointer;
+}
+#iadPlan .iad-plan-floors button.active { background: #0d5c8c; color: #fff; }
+@media (max-width: 700px) {
+  #iadPlan { width: 140px; right: 8px; }
+  #iadPlan .iad-plan-head { font-size: 11px; padding: 5px 6px 5px 8px; }
+}
